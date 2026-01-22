@@ -3,7 +3,6 @@ export default async function productDetails({params,}:{
     }>
 }){
     const productId=(await params).productId
-    console.log(typeof  productId)
     return <div>
         details about product {productId}
     </div>
