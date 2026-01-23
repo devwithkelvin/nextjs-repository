@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+// in this component we get to learn about children props and how they help in routing layouts
+//eg when the url is at /about the children props is replaced with the component that is defined within the about folder
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -27,7 +28,16 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+      <h1 style={{
+          backgroundColor:"green",
+          padding:"2rem"
+      }}>navigation bar</h1>
         {children}
+      <h1 style={{
+          backgroundColor:"green",
+          padding:"2rem"
+      }}>footer bar</h1>
+
       </body>
     </html>
   );
