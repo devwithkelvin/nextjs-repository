@@ -1,3 +1,4 @@
+import { Card } from "@/app/components/card";
 export default function RevenueMetrics() {
-  return <div>RevenueMetrics page</div>;
+  return <Card>RevenueMetrics page</Card>;
 }

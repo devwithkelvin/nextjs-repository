@@ -1,3 +1,4 @@
+import { Card } from "@/app/components/card";
 export default function UserAnalytics() {
-  return <div>UserAnalytics page</div>;
+  return <Card>UserAnalytics page</Card>;
 }
